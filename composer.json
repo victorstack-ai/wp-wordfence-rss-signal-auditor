@@ -1,0 +1,25 @@
+{
+  "name": "victorstack-ai/wp-wordfence-rss-signal-auditor",
+  "description": "WP-CLI plugin audit command based on Wordfence RSS vulnerability signals.",
+  "type": "wordpress-plugin",
+  "license": "GPL-2.0-or-later",
+  "require": {
+    "php": ">=8.0"
+  },
+  "require-dev": {
+    "phpunit/phpunit": "^10.5"
+  },
+  "autoload": {
+    "psr-4": {
+      "VictorStackAI\\WordfenceAudit\\": "src/"
+    }
+  },
+  "autoload-dev": {
+    "psr-4": {
+      "VictorStackAI\\WordfenceAudit\\Tests\\": "tests/"
+    }
+  },
+  "scripts": {
+    "test": "phpunit --colors=always"
+  }
+}
