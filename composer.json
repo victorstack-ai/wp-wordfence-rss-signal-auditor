@@ -1,5 +1,5 @@
 {
-  "name": "victorstack-ai/wp-wordfence-rss-signal-auditor",
+  "name": "victorstack-ai/wordfence-rss-signal-auditor",
   "description": "WP-CLI plugin audit command based on Wordfence RSS vulnerability signals.",
   "type": "wordpress-plugin",
   "license": "GPL-2.0-or-later",

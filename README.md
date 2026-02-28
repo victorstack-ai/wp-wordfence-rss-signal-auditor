@@ -1,4 +1,4 @@
-# WP Wordfence RSS Signal Auditor
+# Wordfence RSS Signal Auditor
 
 A WordPress plugin that adds a WP-CLI command to audit installed plugins against Wordfence RSS vulnerability signals.
 
