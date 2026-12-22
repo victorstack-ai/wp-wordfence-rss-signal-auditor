@@ -2,14 +2,14 @@
 
 declare(strict_types=1);
 
-if ( ! defined( 'ABSPATH' ) ) {
-    exit;
-}
-
 namespace VictorStackAI\WordfenceAudit;
 
 use WP_CLI;
 use WP_CLI\Utils;
+
+if ( ! defined( 'ABSPATH' ) ) {
+    exit;
+}
 
 final class AuditCommand
 {
