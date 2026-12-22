@@ -2,11 +2,11 @@
 
 declare(strict_types=1);
 
+namespace VictorStackAI\WordfenceAudit;
+
 if ( ! defined( 'ABSPATH' ) ) {
     exit;
 }
-
-namespace VictorStackAI\WordfenceAudit;
 
 final class SignalMatcher
 {
